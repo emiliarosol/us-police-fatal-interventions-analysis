@@ -1,1 +1,1 @@
-# us-police-fatal-interventions-analysi
+# us-police-fatal-interventions-analysis
